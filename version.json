@@ -1,0 +1,11 @@
+{
+  "app": "TSL哨兵云",
+  "component": "tesla-sentry-go",
+  "channel": "stable",
+  "version": "3.2.453",
+  "date": "2026-12-11",
+  "binary_url": "https://github.com/chyou38/rock3-go-tslyun/releases/download/v3.2.453/tslsentryd-arm64",
+  "sha256": "e2b1e7febd8502c9d08aedd7429157e2c368e4ecd2c5b6ebb100b92373fcb762",
+  "size": 17868539,
+  "notes": "修复了一些小bug"
+}
